@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="2904" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="2907" class="">
     <defs>
         <style/>
     </defs>
@@ -191,7 +191,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/>
                                     </svg>
-                                    679k added, 328k removed
+                                    680k added, 328k removed
                                 </div>
                             </section>
                             <section>
@@ -2261,36 +2261,6 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
-                            <g transform="translate(-1.7, 7)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-3.4, 8)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-5.1, 9)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-6.8, 10)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-8.5, 11)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-10.2, 12)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
                         </g>
                     </g>
                 </svg>
@@ -2422,13 +2392,8 @@
                             <div class="entry">
                                 <span class="value">8</span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                23
-                                <div class="bottom">Nov.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 24
+                                <div class="bottom">Nov.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -2490,6 +2455,11 @@
                                 <span class="value"></span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 6
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                7
                             </div>
                         </div>
                     </section>
@@ -2499,13 +2469,8 @@
                             <div class="entry">
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
-                                23
-                                <div class="bottom">Nov.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 24
+                                <div class="bottom">Nov.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -2567,6 +2532,11 @@
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 6
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
+                                7
                             </div>
                         </div>
                     </section>
@@ -2828,7 +2798,7 @@
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAABAcFBgECA//EAC0QAAEDAwMBBwMFAAAAAAAAAAECAwQFBhEAEiExBxMiMkFRgRRhkRYzNlLw/8QAGAEAAwEBAAAAAAAAAAAAAAAAAAEDAgT/xAAeEQEAAwACAgMAAAAAAAAAAAABAAIRAyESMRMyQf/aAAwDAQACEQMRAD8AXf6iguAJMd4LP9mdZpFAqd1CfJiTY9OjwQCkFxsd5nPJyRnp00e/Z07vGnUPx/p2crVlR5GwD29xpk25as+3LabbcfYj1GohUpqO0PEWU7DknHBG8nHtn20KnYbHQFxiduD+HRBK+nMtxxCwppojKOfU9ToCiUxmRC3rmIYVuI24J+dMi9rSkURESk1dbTr8poOtgqCFJJcX8Z9P9jUNHsyXGQWkMPOpB4X3raM/GdDUftHS7X1LZflQaptLDLj0ZlcjOMOAZA6jzH7avE0Cv1SiT30963FprJZBJwXVrJJ464CEfnSq7aWVU6iw5TDzheQ8UJVhKMApOfKBnyjrnUV2Y37XYtWj0tl9oRnmy4oloKUPAOAT0H21rk34jPctw5TkG3eTp263ean2gAzEFCIkNMfgeY7yc/g6Ot6+qSqlMipSH0vp8PDB5T6HprSoW9BuCp3hOqYW6/DciKaIwB+2Bg8cjS+lTJCZkhAdO1Cto4HTA10cdPOgP5JWddJ//9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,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" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAwUHBAD/xAArEAABAwMDAgQHAQAAAAAAAAABAgMEAAURBiExEkETUXGBBxQWIkJhgpH/xAAWAQEBAQAAAAAAAAAAAAAAAAADBAX/xAAdEQACAgIDAQAAAAAAAAAAAAABAgADESEEEjFh/9oADAMBAAIRAxEAPwCmytVaZaGVXBoeuBUy1tqaVcr801Yb4YVvbbC0mKkLLp759PKo9JuDhCy48EAHBKq2aS1LChXDE995EYHIUU5887DNY4471KSrEmaCchbCFYal4PxKs9ntLTd8dcdubYCHfDZwFnsSeBkbnyocDWNxv0YTrJYEfIqPS2qS/wBC1Y74SlQx7moZPvNuveopKXpjsOC/sHHUFwOcgEgbjY44NOfrhq1FUOHbZrsVo9DSkTyAUDYbdG3HFIHtCDe4NorLaGpOYKJuopjkZt5sOKCniVfaNgM8D9ClaHcp53pnpp0pi3h1KUpWiKoJIHFI2eas9zJyMKDHNmt0u9To8KCG/HVvlSsDatLeOgdTaer8tzz/ALRNFOra1Lb1NqKSHe3vXXlCWbrLbbACEvLAH9Gp7GPbrHWsGvP2f//Z" width="28" height="28" alt="" />
-                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAABAYHBQP/xAArEAABAwIGAQMDBQAAAAAAAAABAgMEBREABhITIUExFFGBB2GRIkNxoaL/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABgRAQEBAQEAAAAAAAAAAAAAAAABAhIx/9oADAMBAAIRAxEAPwCDekfo9YEmO6WlNAODTchXek4KzL9QqtNluJgSFx4wAHABUq3ube+HyVllFSeciFrb3IbjzRS4CFFFj568jjCJl3LLNUqtTiSLsvFrWwg+SDfn724/GL1eUYndcY1QaqeUpCJaNctmQnU9fnbPgAfzfnDDIpbzTpSj1SUHlISqwtjBpFAlxMpVqqOoTsCW1BbdB8uBdzb+ucW+dSVgRtqJFQNlNxZS+bnvBNmxK52cnaCiIhtj1FQQyADIWSkII8kCxJPHfQwvLzPIny4cyoNsqcjodjuyENcltwLHi4GoAq0+PvhYqDinJ0pazdRcPPzgiO4s019jWdpbrS1J9yAux/0fzh9HguTWZESO/S6bOfcovqhJbacAGtY4CyOjbFoy/mGVmGlMztcYft7akqWW7dXt8/OIA9+iwHR7xv5blONQVpTa24Tzf2GJL//Z" width="28" height="28" alt="" />
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAABwgCBgAEBf/EAC0QAAEDAgUCBQMFAAAAAAAAAAECAwQFEQAGEiExE0EHIlFhgRSRoRUWQmLB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwEC/8QAHBEAAgMBAAMAAAAAAAAAAAAAAQIAESEDMUJh/9oADAMBAAIRAxEAPwAJ+G+T/wBdqAMoA+QOssKNurvyf684Yf8AbVJgQ7QaenqAALaZQNPzbb7Y2sy02DRcnR5sWMj6ijRUCO4BY2AAtfuDjKMmXUYq35aZEZanQ4Q1cbWHkPpvzg+liCEHRraUupeHsavUp5NXjwo7uvRBlw0AOBsbAuWtq47/AIwvWZ6LKy5XZVKni0iOrSSOFDkKHsQQfnDYMuKM+Q2glqOFBaWlG673NzYX2N/xileINApFVzI5KqiF9YtpSmyf4jj/AHCeoMqvTESWWs4VTPOUm6Z0YrbCWURZbxdu4CBuvRbe9rjtz6YL9MpbUOnoSu+vp7qBsv7jc4SKhVidQp6ZlMfUy+g6b8hQ9CO+GayRnaq1fLLEqWmMHbW8iCkdvfCLoqRsb5J+KFdkZdl09hDTbglNrAkuKsUkc3NvcYXnNuZp8yuSHUzFK3IK0EaVbncbcdvjHe8Ws11Cr1gUx9LDUZg3T0kkKOob3JJwNTjLecmlW9M//9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABwYFA//EADAQAAEDAwIEAwYHAAAAAAAAAAECAwQABREGBxITISIxQXEUFSMkUdElMjNCYZGx/8QAFwEBAQEBAAAAAAAAAAAAAAAABAMAAv/EABsRAQADAQADAAAAAAAAAAAAAAEAAgMREjFB/9oADAMBAAIRAxEAPwCv0LrCRGsVsWuUVoEdvIcVkeArT1ju7Di2NxNtWU3AqACgAUAefWha27f63ctsdtuOC2Gxj5pvGMetdJG1uuH2+F6EyvgPh7W3965c6FVVmNLXsATZ1tug9qK2Ro7yWwWgVZA8T9TRu9dm18BCkKwkDOaqLrtjqW0W52VcrVhptviJTLSvI+mE5NEzpihw8J6epouWFb9exNljRb9VbplkJbhwyggjqB/ua1GdY7qtE/hsEr8zgkn17qo7ItXLR3GtmMS46pJJwceFN1oEFldYd3zXu40+LyZ1ttXLxj9M/eof3Vb5HxbtHDExfVbbDXYPTrTbfLZHLSz3+f7v5qDkwWecr8391LJqeiWv5P2f/9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAABwUGAgMI/8QALBAAAQMDAwMCBQUAAAAAAAAAAQIDBAURIQAGEhMxQQcUIlFhkaEjJHGx8f/EABgBAAMBAQAAAAAAAAAAAAAAAAIDBQAE/8QAIREAAQMEAQUAAAAAAAAAAAAAAQACAwQREiEiE0FhgaH/2gAMAwEAAhEDEQA/ADP0/wBqxaXVnjvGLHUCyCw08C4gLJwVhPcWvjSdsfZezY0aS5XKbT1tOJu0hSi4pIGTm+Pn/mjES6g9IjTqytXULFmieJLiQTmye575OdW3Z96hLbgiaiN11JPJxyyCQbhBwe+flqi6nyjJvtW4DTlhYRbWrjZ7+lhvrZFHZc9ztFxxlElISlq3VHG4wkE5R3Ob5H2Nd7UKOzX3BAZW4lSELcJT0QHFC5ATbAzrol5mRQWag85NcmCnSh1WkqteyEE8LYFgvt/WgjcseTLq70p2DTecgl39BwITlR8E3++dJjBI0L+VyyNZYYhWL08grciNswVvSqhNa6amX1iyTnAJ7Cx+/jVmPpxudNXhrgVBqmVBtV5F0hSAnnh0Dye1/wCNC+390VCmvF2KW0rSoEEgm350lU31b3CuX7p1qA4/0QgKW2s8R9Pi06bOMcChhLZYxmNhTbhqmzoFVpFbbckIKln3LoP71a3Bdd7+Uhfm4vqDb3FNozTcWjMIqELj1ELLoCkcs8CL4I/N7+dbJPqvWpCHlSIFIeK1cD1GFKxftleijctTcerL7qGmmAs8umzyShP0AvgaGJ4c3kFuq6A2Yfi//9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAABwAGCAQF/8QAJxAAAgEDAgYCAwEAAAAAAAAAAQIDBAURACEGBxIxQVETFCJhcaH/xAAZAQACAwEAAAAAAAAAAAAAAAABAwIEBQb/xAAfEQACAgIDAQEBAAAAAAAAAAABAwACBBEFEjEhMlH/2gAMAwEAAhEDEQA/AMvfGzthASSce9JNNynuAo4aior0iaVFdo4oyxTPYNuPR9+dWzljwRaJOHbZea2hlqK7Ekzo7gpIAfwVVHnbv7OvVqb9fLTOI7fQ0cgGSC4JbP733O3rXO5fK3uwqxvR6TqWV4rGg9RCTjDhGDh61Qyi4NPOzBXjaLpxnq7d/X+6pYP80uXaFrzVRXHjOdqWysWc/XwGkIOPwG++fJHvRPMq/NJ9dnMPUegtsSPGf3rUwXWYvTDsj3+RbVFeu0V+WfMmOw0aUV0c/EgjihwuQilmLs2N8gNtjbbBGumXjGnuXHkU0NXRrCsjRx1EkYC/GcnqYMNyBsOx2A0MDcag1C/FotezAPpjVZV1/BNG3LjK11F8jEbUy25aMBi5VsF227edxket9ClVDbvsymJcxl26d/GdtV7JHYnUyfZ0cXjqYu+hhvlC/wCqz//Z" width="28" height="28" alt="" />
@@ -3239,7 +3209,7 @@
                 <div class="row">
                     <section class="largeable-column-fields">
                         <div class="field" style="padding-left: 31px">
-                            <b style="color: #BAC200">Your fortune: Average Luck</b>
+                            <b style="color: #16F174">Your fortune: （　´_ゝ`）ﾌｰﾝ </b>
                         </div>
                     </section>
                 </div>
